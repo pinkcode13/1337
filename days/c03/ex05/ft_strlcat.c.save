@@ -1,0 +1,5 @@
+//Reproduce the behavior of the function strlcat (man strlcat).
+
+unsigned int ft_strlcat(char *dest, char *src, unsigned int size)
+       {
+
